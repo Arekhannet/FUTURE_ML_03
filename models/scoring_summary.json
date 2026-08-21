@@ -1,0 +1,11 @@
+{
+  "n_resumes": 120,
+  "n_roles": 5,
+  "spearman_corr_score_vs_fit_level": 0.9227,
+  "spearman_pvalue": 0.0,
+  "avg_skill_match_by_fit_level": {
+    "Partial": 48.0,
+    "Strong": 86.2,
+    "Weak": 2.0
+  }
+}

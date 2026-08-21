@@ -1,0 +1,121 @@
+resume_id,candidate_name,target_role,fit_level,skill_match_pct,final_score,missing_skills
+RES-0013,Lerato N.,Data Analyst,Strong,100.0,0.6855,
+RES-0004,Sibusiso W.,Data Analyst,Strong,100.0,0.6719,
+RES-0001,Palesa G.,Data Analyst,Strong,90.0,0.6145,google sheets
+RES-0002,Mpho V.,Data Analyst,Strong,90.0,0.6123,sql
+RES-0021,Katlego S.,Data Analyst,Strong,80.0,0.5405,excel;google sheets
+RES-0010,Sipho D.,Data Analyst,Strong,70.0,0.4768,data cleaning;python;tableau
+RES-0016,Amahle E.,Data Analyst,Partial,60.0,0.3967,data cleaning;data visualization;google sheets;tableau
+RES-0017,Karabo L.,Data Analyst,Partial,50.0,0.3686,dashboarding;excel;google sheets;python;sql
+RES-0015,Naledi K.,Data Analyst,Partial,50.0,0.3588,dashboarding;data cleaning;data visualization;excel;python
+RES-0011,Tshepo R.,Data Analyst,Partial,50.0,0.3482,data visualization;excel;google sheets;sql;tableau
+RES-0022,Sibusiso W.,Data Analyst,Partial,50.0,0.3463,a/b testing;dashboarding;data cleaning;power bi;tableau
+RES-0005,Nomvula T.,Data Analyst,Partial,50.0,0.3381,a/b testing;data cleaning;data visualization;power bi;python
+RES-0006,Bongani F.,Data Analyst,Partial,50.0,0.338,a/b testing;data cleaning;data visualization;power bi;sql
+RES-0023,Lwazi A.,Data Analyst,Partial,40.0,0.3113,a/b testing;dashboarding;excel;python;sql;tableau
+RES-0018,Thandeka J.,Data Analyst,Partial,40.0,0.284,dashboarding;data cleaning;data visualization;power bi;python;tableau
+RES-0012,Ayanda P.,Data Analyst,Partial,40.0,0.2777,a/b testing;data visualization;google sheets;power bi;python;tableau
+RES-0014,Lwazi A.,Data Analyst,Partial,40.0,0.2734,a/b testing;data cleaning;data visualization;excel;google sheets;power bi
+RES-0008,Lerato N.,Data Analyst,Partial,30.0,0.2119,a/b testing;data cleaning;data visualization;excel;power bi;sql;tableau
+RES-0007,Amahle E.,Data Analyst,Weak,20.0,0.1325,a/b testing;dashboarding;data cleaning;data visualization;excel;google sheets;power bi;tableau
+RES-0019,Given Y.,Data Analyst,Weak,10.0,0.0678,a/b testing;dashboarding;data cleaning;data visualization;excel;google sheets;power bi;python;tableau
+RES-0003,Palesa G.,Data Analyst,Weak,0.0,0.0094,a/b testing;dashboarding;data cleaning;data visualization;excel;google sheets;power bi;python;sql;tableau
+RES-0020,Karabo L.,Data Analyst,Weak,0.0,0.0076,a/b testing;dashboarding;data cleaning;data visualization;excel;google sheets;power bi;python;sql;tableau
+RES-0009,Bongani F.,Data Analyst,Weak,0.0,0.0023,a/b testing;dashboarding;data cleaning;data visualization;excel;google sheets;power bi;python;sql;tableau
+RES-0024,Mpho V.,Data Analyst,Weak,0.0,0.0021,a/b testing;dashboarding;data cleaning;data visualization;excel;google sheets;power bi;python;sql;tableau
+RES-0094,Mpho V.,Digital Marketing Specialist,Strong,100.0,0.7436,
+RES-0085,Thandeka J.,Digital Marketing Specialist,Strong,88.9,0.6497,campaign management
+RES-0076,Ayanda P.,Digital Marketing Specialist,Strong,77.8,0.5832,campaign management;seo
+RES-0084,Lerato N.,Digital Marketing Specialist,Strong,77.8,0.5558,campaign management;google ads
+RES-0077,Bongani F.,Digital Marketing Specialist,Strong,77.8,0.5537,email marketing;google analytics
+RES-0079,Ayanda P.,Digital Marketing Specialist,Partial,66.7,0.502,brand strategy;google ads;hubspot
+RES-0095,Naledi K.,Digital Marketing Specialist,Partial,55.6,0.4247,campaign management;copywriting;email marketing;google ads
+RES-0078,Zanele B.,Digital Marketing Specialist,Partial,55.6,0.4187,brand strategy;content marketing;copywriting;hubspot
+RES-0073,Naledi K.,Digital Marketing Specialist,Partial,55.6,0.4052,content marketing;google ads;google analytics;hubspot
+RES-0082,Naledi K.,Digital Marketing Specialist,Partial,44.4,0.3549,brand strategy;content marketing;copywriting;hubspot;seo
+RES-0093,Nomvula T.,Digital Marketing Specialist,Partial,44.4,0.3453,brand strategy;content marketing;copywriting;google ads;google analytics
+RES-0087,Given Y.,Digital Marketing Specialist,Partial,44.4,0.3449,brand strategy;campaign management;copywriting;google ads;seo
+RES-0088,Palesa G.,Digital Marketing Specialist,Partial,44.4,0.3437,campaign management;content marketing;email marketing;google ads;seo
+RES-0096,Sibusiso W.,Digital Marketing Specialist,Partial,44.4,0.3345,campaign management;content marketing;google ads;google analytics;seo
+RES-0074,Karabo L.,Digital Marketing Specialist,Partial,33.3,0.2645,campaign management;content marketing;copywriting;email marketing;google analytics;seo
+RES-0086,Palesa G.,Digital Marketing Specialist,Partial,33.3,0.2524,brand strategy;content marketing;email marketing;google ads;google analytics;hubspot
+RES-0089,Sipho D.,Digital Marketing Specialist,Weak,0.0,0.0193,brand strategy;campaign management;content marketing;copywriting;email marketing;google ads;google analytics;hubspot;seo
+RES-0080,Karabo L.,Digital Marketing Specialist,Weak,0.0,0.0184,brand strategy;campaign management;content marketing;copywriting;email marketing;google ads;google analytics;hubspot;seo
+RES-0083,Zanele B.,Digital Marketing Specialist,Weak,0.0,0.0152,brand strategy;campaign management;content marketing;copywriting;email marketing;google ads;google analytics;hubspot;seo
+RES-0075,Nomvula T.,Digital Marketing Specialist,Weak,0.0,0.0106,brand strategy;campaign management;content marketing;copywriting;email marketing;google ads;google analytics;hubspot;seo
+RES-0092,Lwazi A.,Digital Marketing Specialist,Weak,0.0,0.0094,brand strategy;campaign management;content marketing;copywriting;email marketing;google ads;google analytics;hubspot;seo
+RES-0091,Kagiso H.,Digital Marketing Specialist,Weak,0.0,0.007,brand strategy;campaign management;content marketing;copywriting;email marketing;google ads;google analytics;hubspot;seo
+RES-0081,Ayanda P.,Digital Marketing Specialist,Weak,0.0,0.0067,brand strategy;campaign management;content marketing;copywriting;email marketing;google ads;google analytics;hubspot;seo
+RES-0090,Sibusiso W.,Digital Marketing Specialist,Weak,0.0,0.0043,brand strategy;campaign management;content marketing;copywriting;email marketing;google ads;google analytics;hubspot;seo
+RES-0071,Palesa G.,Machine Learning Engineer,Strong,100.0,0.6791,
+RES-0072,Ayanda P.,Machine Learning Engineer,Strong,90.9,0.6176,python
+RES-0057,Zanele B.,Machine Learning Engineer,Strong,90.9,0.6089,model deployment
+RES-0068,Lwazi A.,Machine Learning Engineer,Strong,81.8,0.5705,docker;mlops
+RES-0053,Given Y.,Machine Learning Engineer,Partial,81.8,0.5587,data preprocessing;python
+RES-0056,Amahle E.,Machine Learning Engineer,Partial,63.6,0.4518,computer vision;data preprocessing;docker;sql
+RES-0051,Katlego S.,Machine Learning Engineer,Partial,63.6,0.4412,mlops;model deployment;nlp;tensorflow
+RES-0069,Ayanda P.,Machine Learning Engineer,Partial,63.6,0.4316,computer vision;mlops;model deployment;nlp
+RES-0058,Palesa G.,Machine Learning Engineer,Partial,54.5,0.3995,computer vision;docker;nlp;sql;tensorflow
+RES-0055,Amahle E.,Machine Learning Engineer,Partial,54.5,0.3908,data preprocessing;docker;mlops;nlp;sql
+RES-0064,Mpho V.,Machine Learning Engineer,Partial,54.5,0.3816,data preprocessing;docker;mlops;python;pytorch
+RES-0066,Kagiso H.,Machine Learning Engineer,Partial,54.5,0.3728,computer vision;model deployment;python;pytorch;sql
+RES-0060,Thandeka J.,Machine Learning Engineer,Partial,54.5,0.3728,data preprocessing;docker;model deployment;nlp;tensorflow
+RES-0067,Ayanda P.,Machine Learning Engineer,Partial,45.5,0.3193,docker;mlops;model deployment;nlp;pytorch;tensorflow
+RES-0050,Nomvula T.,Machine Learning Engineer,Partial,45.5,0.3,computer vision;data preprocessing;mlops;model deployment;nlp;tensorflow
+RES-0063,Thandeka J.,Machine Learning Engineer,Partial,27.3,0.2142,data preprocessing;docker;mlops;nlp;python;pytorch;sql;tensorflow
+RES-0049,Given Y.,Machine Learning Engineer,Weak,18.2,0.1263,computer vision;data preprocessing;mlops;model deployment;nlp;python;pytorch;sql;tensorflow
+RES-0070,Nomvula T.,Machine Learning Engineer,Weak,9.1,0.0705,computer vision;data preprocessing;docker;mlops;model deployment;nlp;python;pytorch;sql;tensorflow
+RES-0065,Bongani F.,Machine Learning Engineer,Weak,9.1,0.0675,computer vision;data preprocessing;docker;mlops;model deployment;nlp;python;pytorch;sql;tensorflow
+RES-0062,Nomvula T.,Machine Learning Engineer,Weak,0.0,0.0081,computer vision;data preprocessing;docker;machine learning;mlops;model deployment;nlp;python;pytorch;sql;tensorflow
+RES-0054,Sipho D.,Machine Learning Engineer,Weak,0.0,0.0063,computer vision;data preprocessing;docker;machine learning;mlops;model deployment;nlp;python;pytorch;sql;tensorflow
+RES-0052,Zanele B.,Machine Learning Engineer,Weak,0.0,0.0059,computer vision;data preprocessing;docker;machine learning;mlops;model deployment;nlp;python;pytorch;sql;tensorflow
+RES-0061,Lwazi A.,Machine Learning Engineer,Weak,0.0,0.0051,computer vision;data preprocessing;docker;machine learning;mlops;model deployment;nlp;python;pytorch;sql;tensorflow
+RES-0059,Mpho V.,Machine Learning Engineer,Weak,0.0,0.0038,computer vision;data preprocessing;docker;machine learning;mlops;model deployment;nlp;python;pytorch;sql;tensorflow
+RES-0102,Kagiso H.,Project Manager,Strong,100.0,0.675,
+RES-0106,Sibusiso W.,Project Manager,Strong,88.9,0.6244,kanban
+RES-0112,Naledi K.,Project Manager,Strong,88.9,0.6073,scrum
+RES-0119,Karabo L.,Project Manager,Strong,88.9,0.6029,stakeholder management
+RES-0117,Given Y.,Project Manager,Strong,88.9,0.6002,stakeholder management
+RES-0108,Thandeka J.,Project Manager,Strong,77.8,0.5366,agile;confluence
+RES-0111,Palesa G.,Project Manager,Strong,77.8,0.5335,confluence;risk management
+RES-0101,Sipho D.,Project Manager,Strong,77.8,0.5305,agile;risk management
+RES-0100,Palesa G.,Project Manager,Partial,66.7,0.4651,budgeting;kanban;stakeholder management
+RES-0115,Thabo M.,Project Manager,Strong,66.7,0.4539,confluence;gantt charts;risk management
+RES-0097,Nomvula T.,Project Manager,Partial,55.6,0.4081,budgeting;confluence;kanban;scrum
+RES-0109,Karabo L.,Project Manager,Partial,55.6,0.405,confluence;gantt charts;kanban;scrum
+RES-0107,Given Y.,Project Manager,Partial,55.6,0.3895,agile;kanban;resource planning;stakeholder management
+RES-0116,Zanele B.,Project Manager,Partial,44.4,0.3233,agile;budgeting;risk management;scrum;stakeholder management
+RES-0105,Karabo L.,Project Manager,Partial,44.4,0.3073,budgeting;gantt charts;resource planning;risk management;scrum
+RES-0104,Sipho D.,Project Manager,Partial,33.3,0.2596,budgeting;confluence;gantt charts;kanban;scrum;stakeholder management
+RES-0110,Karabo L.,Project Manager,Partial,33.3,0.2527,budgeting;gantt charts;kanban;risk management;scrum;stakeholder management
+RES-0118,Thandeka J.,Project Manager,Partial,33.3,0.2311,agile;gantt charts;kanban;resource planning;risk management;stakeholder management
+RES-0120,Palesa G.,Project Manager,Partial,22.2,0.1669,agile;budgeting;gantt charts;kanban;risk management;scrum;stakeholder management
+RES-0113,Thandeka J.,Project Manager,Weak,0.0,0.0086,agile;budgeting;confluence;gantt charts;kanban;resource planning;risk management;scrum;stakeholder management
+RES-0114,Refilwe C.,Project Manager,Weak,0.0,0.0068,agile;budgeting;confluence;gantt charts;kanban;resource planning;risk management;scrum;stakeholder management
+RES-0099,Palesa G.,Project Manager,Weak,0.0,0.0052,agile;budgeting;confluence;gantt charts;kanban;resource planning;risk management;scrum;stakeholder management
+RES-0103,Nomvula T.,Project Manager,Weak,0.0,0.005,agile;budgeting;confluence;gantt charts;kanban;resource planning;risk management;scrum;stakeholder management
+RES-0098,Lwazi A.,Project Manager,Weak,0.0,0.0022,agile;budgeting;confluence;gantt charts;kanban;resource planning;risk management;scrum;stakeholder management
+RES-0043,Ayanda P.,Software Engineer,Strong,100.0,0.6756,
+RES-0030,Tshepo R.,Software Engineer,Strong,90.0,0.6304,docker
+RES-0034,Katlego S.,Software Engineer,Strong,90.0,0.6119,python
+RES-0046,Zanele B.,Software Engineer,Strong,90.0,0.608,object oriented programming
+RES-0040,Naledi K.,Software Engineer,Strong,80.0,0.5424,algorithms;ci/cd
+RES-0042,Refilwe C.,Software Engineer,Strong,80.0,0.5289,object oriented programming;unit testing
+RES-0032,Zanele B.,Software Engineer,Strong,70.0,0.4693,aws;linux;object oriented programming
+RES-0037,Lwazi A.,Software Engineer,Partial,60.0,0.4225,aws;data structures;java;unit testing
+RES-0038,Refilwe C.,Software Engineer,Partial,60.0,0.4116,algorithms;data structures;java;unit testing
+RES-0047,Bongani F.,Software Engineer,Partial,60.0,0.4103,aws;ci/cd;data structures;unit testing
+RES-0044,Amahle E.,Software Engineer,Partial,50.0,0.3658,algorithms;aws;java;linux;python
+RES-0048,Tshepo R.,Software Engineer,Partial,50.0,0.3644,aws;data structures;java;object oriented programming;python
+RES-0027,Mpho V.,Software Engineer,Partial,50.0,0.3346,aws;data structures;linux;object oriented programming;unit testing
+RES-0036,Naledi K.,Software Engineer,Partial,40.0,0.2972,algorithms;data structures;docker;linux;python;unit testing
+RES-0026,Katlego S.,Software Engineer,Partial,40.0,0.2914,algorithms;ci/cd;docker;java;linux;unit testing
+RES-0035,Karabo L.,Software Engineer,Partial,40.0,0.2712,algorithms;aws;data structures;object oriented programming;python;unit testing
+RES-0033,Zanele B.,Software Engineer,Partial,30.0,0.2313,algorithms;aws;ci/cd;data structures;docker;java;python
+RES-0041,Karabo L.,Software Engineer,Partial,30.0,0.2005,algorithms;ci/cd;data structures;docker;java;object oriented programming;unit testing
+RES-0025,Zanele B.,Software Engineer,Weak,0.0,0.0109,algorithms;aws;ci/cd;data structures;docker;java;linux;object oriented programming;python;unit testing
+RES-0045,Mpho V.,Software Engineer,Weak,0.0,0.0092,algorithms;aws;ci/cd;data structures;docker;java;linux;object oriented programming;python;unit testing
+RES-0028,Tshepo R.,Software Engineer,Weak,0.0,0.0068,algorithms;aws;ci/cd;data structures;docker;java;linux;object oriented programming;python;unit testing
+RES-0031,Sipho D.,Software Engineer,Weak,0.0,0.006,algorithms;aws;ci/cd;data structures;docker;java;linux;object oriented programming;python;unit testing
+RES-0039,Sipho D.,Software Engineer,Weak,0.0,0.0046,algorithms;aws;ci/cd;data structures;docker;java;linux;object oriented programming;python;unit testing
+RES-0029,Refilwe C.,Software Engineer,Weak,0.0,0.002,algorithms;aws;ci/cd;data structures;docker;java;linux;object oriented programming;python;unit testing
